@@ -1,0 +1,3 @@
+sports = ["soccer", "Vallyball", "Karate"]
+for sport in sports:
+  print(sport) 
